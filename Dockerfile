@@ -1,6 +1,5 @@
-
 FROM nodered/node-red:latest
 
-ENV PORT=10000
+COPY settings.js /data/settings.js
 
-EXPOSE 10000
+EXPOSE 1880
